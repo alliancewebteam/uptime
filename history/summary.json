@@ -36,7 +36,6 @@
     "timeMonth": 1696,
     "timeYear": 1144,
     "dailyMinutesDown": {
-      "2025-12-18": 41,
       "2025-12-23": 41,
       "2025-12-24": 28,
       "2025-12-26": 48,
@@ -556,8 +555,7 @@
       "2025-12-22": 1440,
       "2025-12-21": 1440,
       "2025-12-20": 1440,
-      "2025-12-19": 1440,
-      "2025-12-18": 1440
+      "2025-12-19": 1440
     }
   },
   {
@@ -628,17 +626,17 @@
     "url": "https://buchergroup.com",
     "icon": "https://icons.duckduckgo.com/ip3/buchergroup.com.ico",
     "slug": "bucher-group",
-    "status": "down",
-    "uptime": "99.10%",
-    "uptimeDay": "98.18%",
-    "uptimeWeek": "91.32%",
-    "uptimeMonth": "96.14%",
-    "uptimeYear": "97.88%",
-    "time": 2424,
-    "timeDay": 4472,
-    "timeWeek": 4061,
-    "timeMonth": 3210,
-    "timeYear": 2360,
+    "status": "up",
+    "uptime": "99.09%",
+    "uptimeDay": "87.69%",
+    "uptimeWeek": "89.83%",
+    "uptimeMonth": "95.79%",
+    "uptimeYear": "97.85%",
+    "time": 2427,
+    "timeDay": 3959,
+    "timeWeek": 3984,
+    "timeMonth": 3217,
+    "timeYear": 2362,
     "dailyMinutesDown": {
       "2026-01-18": 672,
       "2026-01-17": 620,
@@ -720,7 +718,8 @@
       "2026-11-21": 766,
       "2026-11-22": 52,
       "2026-12-15": 848,
-      "2026-12-17": 26
+      "2026-12-18": 115,
+      "2026-12-17": 63
     }
   },
   {
@@ -728,17 +727,17 @@
     "url": "https://bucklandsales.com",
     "icon": "https://icons.duckduckgo.com/ip3/bucklandsales.com.ico",
     "slug": "buckland-sales",
-    "status": "down",
-    "uptime": "99.22%",
-    "uptimeDay": "98.52%",
-    "uptimeWeek": "91.42%",
-    "uptimeMonth": "96.18%",
-    "uptimeYear": "98.15%",
+    "status": "up",
+    "uptime": "99.20%",
+    "uptimeDay": "88.02%",
+    "uptimeWeek": "89.92%",
+    "uptimeMonth": "95.83%",
+    "uptimeYear": "98.12%",
     "time": 397,
-    "timeDay": 457,
-    "timeWeek": 389,
-    "timeMonth": 394,
-    "timeYear": 387,
+    "timeDay": 389,
+    "timeWeek": 381,
+    "timeMonth": 392,
+    "timeYear": 386,
     "dailyMinutesDown": {
       "2025-12-27": 15,
       "2025-12-30": 20,
@@ -820,7 +819,8 @@
       "2026-11-21": 762,
       "2026-11-22": 47,
       "2026-12-15": 843,
-      "2026-12-17": 21
+      "2026-12-18": 115,
+      "2026-12-17": 58
     }
   },
   {
@@ -925,7 +925,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "92.95%",
+    "uptimeYear": "92.98%",
     "time": 521,
     "timeDay": 224,
     "timeWeek": 156,
@@ -957,7 +957,6 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
       "2026-08-18": 41
     }
   },
@@ -1257,17 +1256,17 @@
     "url": "https://fortneyprinting.com",
     "icon": "https://icons.duckduckgo.com/ip3/fortneyprinting.com.ico",
     "slug": "fortney-printing",
-    "status": "down",
-    "uptime": "99.25%",
-    "uptimeDay": "98.48%",
-    "uptimeWeek": "91.42%",
-    "uptimeMonth": "96.18%",
-    "uptimeYear": "98.22%",
+    "status": "up",
+    "uptime": "99.24%",
+    "uptimeDay": "88.04%",
+    "uptimeWeek": "89.92%",
+    "uptimeMonth": "95.84%",
+    "uptimeYear": "98.20%",
     "time": 1011,
-    "timeDay": 354,
-    "timeWeek": 438,
-    "timeMonth": 502,
-    "timeYear": 824,
+    "timeDay": 484,
+    "timeWeek": 469,
+    "timeMonth": 508,
+    "timeYear": 806,
     "dailyMinutesDown": {
       "2025-12-19": 31,
       "2025-12-20": 124,
@@ -1340,7 +1339,8 @@
       "2026-11-21": 761,
       "2026-11-22": 47,
       "2026-12-15": 843,
-      "2026-12-17": 22
+      "2026-12-18": 115,
+      "2026-12-17": 57
     }
   },
   {
@@ -1453,7 +1453,6 @@
     "timeMonth": 215,
     "timeYear": 171,
     "dailyMinutesDown": {
-      "2025-12-18": 49,
       "2026-03-31": 51
     }
   },
@@ -1501,16 +1500,16 @@
     "url": "https://grovemiller.com",
     "icon": "https://icons.duckduckgo.com/ip3/grovemiller.com.ico",
     "slug": "grove-miller-engineering",
-    "status": "down",
-    "uptime": "99.21%",
-    "uptimeDay": "98.80%",
-    "uptimeWeek": "91.51%",
-    "uptimeMonth": "96.22%",
-    "uptimeYear": "98.19%",
+    "status": "up",
+    "uptime": "99.20%",
+    "uptimeDay": "88.38%",
+    "uptimeWeek": "90.02%",
+    "uptimeMonth": "95.88%",
+    "uptimeYear": "98.16%",
     "time": 249,
-    "timeDay": 290,
-    "timeWeek": 211,
-    "timeMonth": 218,
+    "timeDay": 206,
+    "timeWeek": 200,
+    "timeMonth": 215,
     "timeYear": 246,
     "dailyMinutesDown": {
       "2025-12-26": 22,
@@ -1593,7 +1592,8 @@
       "2026-11-21": 756,
       "2026-11-22": 42,
       "2026-12-15": 839,
-      "2026-12-17": 17
+      "2026-12-18": 115,
+      "2026-12-17": 52
     }
   },
   {
@@ -1648,9 +1648,7 @@
     "timeWeek": 691,
     "timeMonth": 523,
     "timeYear": 376,
-    "dailyMinutesDown": {
-      "2025-12-18": 17
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Henry's Lock and Key Service",
@@ -1686,9 +1684,7 @@
     "timeWeek": 221,
     "timeMonth": 738,
     "timeYear": 347,
-    "dailyMinutesDown": {
-      "2025-12-18": 73
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Indian Creek",
@@ -1707,7 +1703,6 @@
     "timeMonth": 257,
     "timeYear": 315,
     "dailyMinutesDown": {
-      "2025-12-18": 45,
       "2025-12-21": 20
     }
   },
@@ -2162,16 +2157,16 @@
     "url": "https://millerplatingnj.com",
     "icon": "https://icons.duckduckgo.com/ip3/millerplatingnj.com.ico",
     "slug": "miller-and-son-electro-plating",
-    "status": "down",
-    "uptime": "98.61%",
-    "uptimeDay": "99.08%",
-    "uptimeWeek": "91.60%",
-    "uptimeMonth": "96.27%",
-    "uptimeYear": "96.72%",
+    "status": "up",
+    "uptime": "98.60%",
+    "uptimeDay": "88.72%",
+    "uptimeWeek": "90.12%",
+    "uptimeMonth": "95.93%",
+    "uptimeYear": "96.70%",
     "time": 328,
-    "timeDay": 291,
-    "timeWeek": 199,
-    "timeMonth": 206,
+    "timeDay": 195,
+    "timeWeek": 186,
+    "timeMonth": 202,
     "timeYear": 337,
     "dailyMinutesDown": {
       "2026-01-08": 82,
@@ -2257,7 +2252,8 @@
       "2026-11-21": 751,
       "2026-11-22": 37,
       "2026-12-15": 834,
-      "2026-12-17": 13
+      "2026-12-18": 115,
+      "2026-12-17": 47
     }
   },
   {
@@ -2284,18 +2280,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/myamerilock.com.ico",
     "slug": "my-amerilock",
     "status": "down",
-    "uptime": "91.01%",
+    "uptime": "91.00%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "78.79%",
+    "uptimeYear": "78.76%",
     "time": 2592,
     "timeDay": 1596,
     "timeWeek": 1568,
     "timeMonth": 1396,
     "timeYear": 2460,
     "dailyMinutesDown": {
-      "2025-12-18": 37,
       "2025-12-23": 33,
       "2025-12-24": 24,
       "2025-12-26": 40,
@@ -2371,7 +2366,8 @@
       "2026-08-19": 18,
       "2026-08-25": 43,
       "2026-10-04": 19,
-      "2026-12-17": 1406,
+      "2026-12-18": 119,
+      "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -2477,7 +2473,7 @@
     "uptime": "99.69%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "87.14%",
-    "uptimeMonth": "94.57%",
+    "uptimeMonth": "94.87%",
     "uptimeYear": "99.38%",
     "time": 412,
     "timeDay": 100,
@@ -2550,7 +2546,6 @@
     "timeMonth": 359,
     "timeYear": 513,
     "dailyMinutesDown": {
-      "2025-12-18": 43,
       "2025-12-19": 18,
       "2026-03-31": 72,
       "2026-07-26": 134,
@@ -2581,7 +2576,6 @@
     "timeMonth": 359,
     "timeYear": 513,
     "dailyMinutesDown": {
-      "2025-12-18": 43,
       "2025-12-19": 18,
       "2026-03-31": 72,
       "2026-07-26": 134,
@@ -2652,7 +2646,6 @@
     "timeMonth": 299,
     "timeYear": 395,
     "dailyMinutesDown": {
-      "2025-12-18": 42,
       "2025-12-21": 19,
       "2025-12-25": 616,
       "2025-12-24": 1440,
@@ -2880,7 +2873,6 @@
     "timeMonth": 251,
     "timeYear": 378,
     "dailyMinutesDown": {
-      "2025-12-18": 36,
       "2025-12-23": 32,
       "2025-12-24": 24,
       "2025-12-26": 39,
@@ -3038,19 +3030,18 @@
     "url": "https://szelesas.com",
     "icon": "https://icons.duckduckgo.com/ip3/szelesas.com.ico",
     "slug": "szeles-and-associates",
-    "status": "down",
-    "uptime": "99.28%",
-    "uptimeDay": "99.70%",
-    "uptimeWeek": "91.78%",
-    "uptimeMonth": "96.35%",
-    "uptimeYear": "98.33%",
-    "time": 563,
-    "timeDay": 458,
-    "timeWeek": 528,
-    "timeMonth": 588,
-    "timeYear": 562,
+    "status": "up",
+    "uptime": "99.27%",
+    "uptimeDay": "89.38%",
+    "uptimeWeek": "90.30%",
+    "uptimeMonth": "96.01%",
+    "uptimeYear": "98.30%",
+    "time": 562,
+    "timeDay": 332,
+    "timeWeek": 488,
+    "timeMonth": 575,
+    "timeYear": 561,
     "dailyMinutesDown": {
-      "2025-12-18": 36,
       "2025-12-23": 31,
       "2025-12-24": 23,
       "2025-12-26": 38,
@@ -3126,7 +3117,8 @@
       "2026-11-21": 742,
       "2026-11-22": 28,
       "2026-12-15": 824,
-      "2026-12-17": 4
+      "2026-12-18": 116,
+      "2026-12-17": 37
     }
   },
   {
@@ -3203,7 +3195,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/v3fitnesspro.com.ico",
     "slug": "v3-fitness-pro",
     "status": "up",
-    "uptime": "97.36%",
+    "uptime": "97.37%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -3214,7 +3206,6 @@
     "timeMonth": 348,
     "timeYear": 334,
     "dailyMinutesDown": {
-      "2025-12-18": 41,
       "2025-12-21": 19,
       "2025-12-25": 616,
       "2025-12-24": 1440,
