@@ -14,7 +14,7 @@
     "timeDay": 317,
     "timeWeek": 369,
     "timeMonth": 336,
-    "timeYear": 1130,
+    "timeYear": 1133,
     "dailyMinutesDown": {
       "2026-10-16": 301
     }
@@ -34,7 +34,7 @@
     "timeDay": 987,
     "timeWeek": 1075,
     "timeMonth": 1134,
-    "timeYear": 1191,
+    "timeYear": 1194,
     "dailyMinutesDown": {
       "2026-01-05": 16,
       "2026-01-08": 86,
@@ -134,7 +134,7 @@
     "timeDay": 99,
     "timeWeek": 118,
     "timeMonth": 142,
-    "timeYear": 204,
+    "timeYear": 205,
     "dailyMinutesDown": {}
   },
   {
@@ -143,7 +143,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/arthrex-lancaster.com.ico",
     "slug": "arthrex-lancaster",
     "status": "up",
-    "uptime": "97.92%",
+    "uptime": "97.93%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "96.91%",
@@ -331,7 +331,7 @@
     "timeDay": 2775,
     "timeWeek": 916,
     "timeMonth": 349,
-    "timeYear": 386,
+    "timeYear": 388,
     "dailyMinutesDown": {
       "2026-07-24": 862,
       "2026-07-23": 1440,
@@ -573,7 +573,7 @@
     "timeDay": 641,
     "timeWeek": 675,
     "timeMonth": 705,
-    "timeYear": 764,
+    "timeYear": 765,
     "dailyMinutesDown": {
       "2026-04-22": 68,
       "2026-04-21": 12,
@@ -610,15 +610,15 @@
     "slug": "bucher-group",
     "status": "up",
     "uptime": "99.11%",
-    "uptimeDay": "81.91%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "90.17%",
     "uptimeMonth": "94.77%",
     "uptimeYear": "97.87%",
     "time": 2411,
-    "timeDay": 390,
+    "timeDay": 294,
     "timeWeek": 1496,
     "timeMonth": 3172,
-    "timeYear": 2348,
+    "timeYear": 2346,
     "dailyMinutesDown": {
       "2026-01-21": 123,
       "2026-01-27": 27,
@@ -711,12 +711,12 @@
     "slug": "buckland-sales",
     "status": "up",
     "uptime": "99.13%",
-    "uptimeDay": "81.91%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "90.31%",
     "uptimeMonth": "94.85%",
     "uptimeYear": "97.92%",
     "time": 393,
-    "timeDay": 206,
+    "timeDay": 137,
     "timeWeek": 257,
     "timeMonth": 369,
     "timeYear": 381,
@@ -813,12 +813,12 @@
     "slug": "cantate-carlisle",
     "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "81.91%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "96.60%",
     "uptimeMonth": "99.22%",
     "uptimeYear": "99.85%",
     "time": 677,
-    "timeDay": 3214,
+    "timeDay": 3077,
     "timeWeek": 911,
     "timeMonth": 530,
     "timeYear": 677,
@@ -833,12 +833,12 @@
     "slug": "carlisle-theatre",
     "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "81.91%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "96.60%",
     "uptimeMonth": "99.22%",
     "uptimeYear": "99.93%",
     "time": 825,
-    "timeDay": 156,
+    "timeDay": 152,
     "timeWeek": 448,
     "timeMonth": 1005,
     "timeYear": 715,
@@ -899,7 +899,7 @@
     "timeDay": 125,
     "timeWeek": 112,
     "timeMonth": 286,
-    "timeYear": 363,
+    "timeYear": 362,
     "dailyMinutesDown": {}
   },
   {
@@ -912,7 +912,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "96.73%",
+    "uptimeYear": "96.79%",
     "time": 486,
     "timeDay": 121,
     "timeWeek": 106,
@@ -967,7 +967,7 @@
     "timeDay": 160,
     "timeWeek": 149,
     "timeMonth": 430,
-    "timeYear": 1085,
+    "timeYear": 1083,
     "dailyMinutesDown": {}
   },
   {
@@ -1051,7 +1051,7 @@
     "timeDay": 331,
     "timeWeek": 313,
     "timeMonth": 328,
-    "timeYear": 387,
+    "timeYear": 386,
     "dailyMinutesDown": {
       "2026-02-04": 32,
       "2026-03-25": 150,
@@ -1091,7 +1091,7 @@
     "timeDay": 1640,
     "timeWeek": 1174,
     "timeMonth": 915,
-    "timeYear": 741,
+    "timeYear": 743,
     "dailyMinutesDown": {}
   },
   {
@@ -1220,7 +1220,7 @@
     "timeDay": 118,
     "timeWeek": 120,
     "timeMonth": 202,
-    "timeYear": 173,
+    "timeYear": 172,
     "dailyMinutesDown": {
       "2026-01-13": 93
     }
@@ -1240,7 +1240,7 @@
     "timeDay": 254,
     "timeWeek": 367,
     "timeMonth": 497,
-    "timeYear": 605,
+    "timeYear": 603,
     "dailyMinutesDown": {
       "2026-01-20": 97,
       "2026-01-21": 55,
@@ -1344,11 +1344,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.02%",
     "uptimeYear": "98.97%",
-    "time": 343,
+    "time": 339,
     "timeDay": 431,
     "timeWeek": 346,
     "timeMonth": 307,
-    "timeYear": 338,
+    "timeYear": 337,
     "dailyMinutesDown": {
       "2026-01-05": 21,
       "2026-01-09": 40,
@@ -1473,12 +1473,12 @@
     "slug": "grove-miller-engineering",
     "status": "up",
     "uptime": "99.12%",
-    "uptimeDay": "81.99%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "90.46%",
     "uptimeMonth": "94.93%",
     "uptimeYear": "97.96%",
     "time": 247,
-    "timeDay": 128,
+    "timeDay": 46,
     "timeWeek": 185,
     "timeMonth": 219,
     "timeYear": 243,
@@ -1583,7 +1583,7 @@
     "timeDay": 86,
     "timeWeek": 96,
     "timeMonth": 196,
-    "timeYear": 254,
+    "timeYear": 253,
     "dailyMinutesDown": {}
   },
   {
@@ -1673,7 +1673,7 @@
     "timeDay": 1960,
     "timeWeek": 706,
     "timeMonth": 353,
-    "timeYear": 316,
+    "timeYear": 315,
     "dailyMinutesDown": {}
   },
   {
@@ -1691,7 +1691,7 @@
     "timeDay": 107,
     "timeWeek": 249,
     "timeMonth": 487,
-    "timeYear": 1304,
+    "timeYear": 1300,
     "dailyMinutesDown": {
       "2026-02-05": 31,
       "2026-02-06": 29,
@@ -1943,7 +1943,7 @@
     "timeDay": 322,
     "timeWeek": 308,
     "timeMonth": 347,
-    "timeYear": 309,
+    "timeYear": 310,
     "dailyMinutesDown": {}
   },
   {
@@ -2084,7 +2084,7 @@
     "timeDay": 136,
     "timeWeek": 113,
     "timeMonth": 190,
-    "timeYear": 567,
+    "timeYear": 568,
     "dailyMinutesDown": {}
   },
   {
@@ -2130,12 +2130,12 @@
     "slug": "miller-and-son-electro-plating",
     "status": "up",
     "uptime": "98.54%",
-    "uptimeDay": "82.04%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "90.60%",
     "uptimeMonth": "95.00%",
     "uptimeYear": "96.51%",
     "time": 326,
-    "timeDay": 144,
+    "timeDay": 79,
     "timeWeek": 192,
     "timeMonth": 207,
     "timeYear": 336,
@@ -2243,7 +2243,7 @@
     "timeDay": 97,
     "timeWeek": 96,
     "timeMonth": 470,
-    "timeYear": 421,
+    "timeYear": 422,
     "dailyMinutesDown": {}
   },
   {
@@ -2252,16 +2252,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/myamerilock.com.ico",
     "slug": "my-amerilock",
     "status": "down",
-    "uptime": "89.57%",
+    "uptime": "89.55%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "75.05%",
+    "uptimeYear": "74.98%",
     "time": 2550,
     "timeDay": 148,
     "timeWeek": 279,
     "timeMonth": 1393,
-    "timeYear": 2377,
+    "timeYear": 2375,
     "dailyMinutesDown": {
       "2026-01-08": 82,
       "2026-01-18": 70,
@@ -2334,7 +2334,7 @@
       "2026-08-19": 18,
       "2026-08-25": 43,
       "2026-10-04": 19,
-      "2026-12-31": 1090,
+      "2026-12-31": 1414,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -2450,17 +2450,17 @@
     "url": "https://primefyre.com",
     "icon": "https://icons.duckduckgo.com/ip3/primefyre.com.ico",
     "slug": "prime-fyre-llc",
-    "status": "down",
-    "uptime": "99.62%",
-    "uptimeDay": "81.79%",
-    "uptimeWeek": "92.96%",
-    "uptimeMonth": "92.73%",
-    "uptimeYear": "99.20%",
-    "time": 370,
-    "timeDay": 105,
-    "timeWeek": 106,
+    "status": "up",
+    "uptime": "99.60%",
+    "uptimeDay": "77.52%",
+    "uptimeWeek": "89.78%",
+    "uptimeMonth": "92.00%",
+    "uptimeYear": "99.14%",
+    "time": 368,
+    "timeDay": 90,
+    "timeWeek": 108,
     "timeMonth": 98,
-    "timeYear": 280,
+    "timeYear": 279,
     "dailyMinutesDown": {
       "2026-11-15": 17,
       "2026-11-16": 615,
@@ -2475,7 +2475,7 @@
       "2026-12-20": 225,
       "2026-12-27": 378,
       "2026-12-30": 328,
-      "2026-12-31": 3
+      "2026-12-31": 324
     }
   },
   {
@@ -2493,7 +2493,7 @@
     "timeDay": 314,
     "timeWeek": 296,
     "timeMonth": 303,
-    "timeYear": 262,
+    "timeYear": 263,
     "dailyMinutesDown": {}
   },
   {
@@ -2511,7 +2511,7 @@
     "timeDay": 62,
     "timeWeek": 172,
     "timeMonth": 411,
-    "timeYear": 471,
+    "timeYear": 472,
     "dailyMinutesDown": {}
   },
   {
@@ -2623,7 +2623,7 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.43%",
-    "time": 505,
+    "time": 393,
     "timeDay": 108,
     "timeWeek": 113,
     "timeMonth": 212,
@@ -2757,11 +2757,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/150.ship.edu.ico",
     "slug": "shippensburg-university-150th-anniversary",
     "status": "up",
-    "uptime": "97.73%",
+    "uptime": "97.74%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "96.34%",
-    "uptimeYear": "97.73%",
+    "uptimeYear": "97.74%",
     "time": 581,
     "timeDay": 280,
     "timeWeek": 298,
@@ -2841,7 +2841,7 @@
     "uptime": "97.96%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "90.87%",
+    "uptimeMonth": "91.61%",
     "uptimeYear": "95.17%",
     "time": 386,
     "timeDay": 342,
@@ -2939,7 +2939,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/strubeinc.net.ico",
     "slug": "strube-inc",
     "status": "up",
-    "uptime": "91.52%",
+    "uptime": "91.53%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -2948,7 +2948,7 @@
     "timeDay": 79,
     "timeWeek": 230,
     "timeMonth": 247,
-    "timeYear": 224,
+    "timeYear": 221,
     "dailyMinutesDown": {
       "2026-02-03": 1170,
       "2026-02-02": 1440,
@@ -3004,12 +3004,12 @@
     "slug": "szeles-and-associates",
     "status": "up",
     "uptime": "99.20%",
-    "uptimeDay": "82.09%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "90.89%",
     "uptimeMonth": "95.17%",
     "uptimeYear": "98.11%",
     "time": 559,
-    "timeDay": 221,
+    "timeDay": 107,
     "timeWeek": 510,
     "timeMonth": 578,
     "timeYear": 557,
@@ -3107,7 +3107,7 @@
     "timeDay": 109,
     "timeWeek": 118,
     "timeMonth": 301,
-    "timeYear": 292,
+    "timeYear": 293,
     "dailyMinutesDown": {}
   },
   {
@@ -3175,7 +3175,7 @@
     "timeDay": 105,
     "timeWeek": 118,
     "timeMonth": 269,
-    "timeYear": 263,
+    "timeYear": 260,
     "dailyMinutesDown": {
       "2026-01-01": 34,
       "2026-01-03": 19,
@@ -3199,7 +3199,7 @@
     "timeDay": 105,
     "timeWeek": 113,
     "timeMonth": 269,
-    "timeYear": 269,
+    "timeYear": 264,
     "dailyMinutesDown": {}
   },
   {
@@ -3217,7 +3217,7 @@
     "timeDay": 136,
     "timeWeek": 278,
     "timeMonth": 290,
-    "timeYear": 715,
+    "timeYear": 716,
     "dailyMinutesDown": {
       "2026-01-16": 131,
       "2026-01-15": 3,
@@ -3241,7 +3241,7 @@
     "timeDay": 158,
     "timeWeek": 127,
     "timeMonth": 355,
-    "timeYear": 275,
+    "timeYear": 276,
     "dailyMinutesDown": {}
   },
   {
@@ -3259,7 +3259,7 @@
     "timeDay": 113,
     "timeWeek": 106,
     "timeMonth": 197,
-    "timeYear": 391,
+    "timeYear": 392,
     "dailyMinutesDown": {}
   },
   {
@@ -3402,7 +3402,7 @@
     "timeDay": 133,
     "timeWeek": 114,
     "timeMonth": 293,
-    "timeYear": 254,
+    "timeYear": 255,
     "dailyMinutesDown": {
       "2026-04-30": 71
     }
@@ -3422,7 +3422,7 @@
     "timeDay": 2302,
     "timeWeek": 2358,
     "timeMonth": 2475,
-    "timeYear": 462,
+    "timeYear": 461,
     "dailyMinutesDown": {
       "2026-01-05": 18,
       "2026-01-09": 37,
